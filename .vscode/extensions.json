@@ -1,0 +1,7 @@
+{
+  "recommendations": [
+    "abyo-software.love2d-dev-tools",
+    "sumneko.lua",
+    "tomblind.local-lua-debugger-vscode"
+  ]
+}
