@@ -10,7 +10,18 @@ Welcome to the **Background Designs Generator**! This is a fun and creative proj
 - 📸 **Screenshot Magic**: Click anywhere to save your favorite design as a PNG image!
 - 🖥️ **Fullscreen Experience**: Runs in fullscreen for maximum immersion!
 
-## 🚀 How to Run
+## � Future Designs
+
+Here are some exciting background pattern ideas to add in the future! 🌟
+
+- [ ] **Stripes** 🏞️: Alternating thick horizontal or vertical stripes across the screen.
+- [ ] **Diagonal** 🔄: Diagonal lines crossing the screen, like a tilted grid.
+- [ ] **Honeycomb** 🐝: Hexagonal shapes arranged in a beehive pattern.
+- [ ] **Spiral** 🌀: A twisting spiral emanating from the center.
+- [ ] **Bricks** 🧱: Offset rows like a classic brick wall.
+- [ ] **Waves** 🌊: Curvy, sinusoidal wave lines for a flowing effect.
+
+## �🚀 How to Run
 
 1. Make sure you have [LÖVE](https://love2d.org/) installed on your system. 💻
 2. Download or clone this repository. 📥
